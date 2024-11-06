@@ -1,5 +1,3 @@
-# Scrape HTML Code and Copy to Clipboard
-
 This Python script scrapes the HTML code from a specified URL, removes `<style>` and `<script>` tags, and copies the cleaned HTML code to the clipboard. It’s particularly useful when you need the raw HTML content of a webpage without any embedded styles or scripts.
 
 ## What the Script Does
