@@ -1,9 +1,3 @@
-Here’s a Markdown document explaining the script and its usage options, suitable for adding to a GitHub wiki:
-
----
-
-# Image to PDF Converter Script
-
 This script converts a set of images into a single PDF document. It takes either image paths passed via the command line or automatically collects images from the `./imgs` folder in the current working directory. The images are added to the PDF with proper aspect ratio, and the output PDF is saved in a newly created folder.
 
 ## Requirements
@@ -93,7 +87,3 @@ output_2024.11.06-15.30.00/
 - **Saving Output**:
   - The script creates a timestamped output folder and saves the PDF and images there.
   - It deletes the original images from the `./imgs` folder.
-
----
-
-This page provides all necessary information to use the script effectively and add it to your workflow.
