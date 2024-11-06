@@ -1,66 +1,60 @@
-Hier ist eine Beschreibung des Skripts in Markdown, die für ein GitHub-Wiki geeignet ist:
+This Python script allows you to resize an image by providing a scaling factor and the filename as input parameters. The script uses the `Pillow` library to change the image size and save the result under a new filename.
 
----
-
-# Bildskalierungsskript
-
-Dieses Python-Skript dient dazu, Bilder zu skalieren, indem es den Benutzer auffordert, den Skalierungsfaktor und den Dateinamen als Eingabeparameter bereitzustellen. Das Skript verwendet die `Pillow`-Bibliothek, um die Größe des Bildes zu ändern und das Ergebnis zu speichern.
-
-## Anforderungen
+## Requirements
 
 - Python 3.x
-- `Pillow`-Bibliothek (für die Bildverarbeitung)
+- `Pillow` library (for image processing)
 
-Installieren Sie `Pillow` mit folgendem Befehl:
+Install `Pillow` with the following command:
 ```bash
 pip install Pillow
 ```
 
-## Funktionsweise
+## How It Works
 
-Das Skript liest ein Bild, skalieren es entsprechend dem angegebenen Skalierungsfaktor und speichert es unter einem neuen Dateinamen. Der neue Dateiname enthält den Skalierungsfaktor, um die Versionen zu unterscheiden.
+The script reads an image, resizes it according to the given scaling factor, and saves it with a new filename. The new filename includes the scaling factor to differentiate between versions.
 
-### Parameter
+### Parameters
 
-Das Skript erwartet zwei Parameter:
+The script expects two parameters:
 
-1. **Dateiname** (`filename`): Der Pfad zum Bild, das skaliert werden soll.
-2. **Faktor** (`factor`): Der Skalierungsfaktor, der angibt, wie viel das Bild vergrößert oder verkleinert werden soll. Ein Wert von `1.0` bedeutet keine Änderung der Größe.
+1. **Filename** (`filename`): The path to the image that should be resized.
+2. **Factor** (`factor`): The scaling factor that determines how much the image should be enlarged or reduced. A value of `1.0` means no change in size.
 
-### Verwendung
+### Usage
 
 ```bash
-python script.py <Dateiname> <Faktor>
+python script.py <Filename> <Factor>
 ```
 
-- **`<Dateiname>`**: Der Pfad zum Bild, das skaliert werden soll (z. B. `image.jpg`).
-- **`<Faktor>`**: Der Skalierungsfaktor (z. B. `0.5` für eine Verkleinerung um die Hälfte oder `2` für eine Verdopplung der Größe).
+- **`<Filename>`**: The path to the image to be resized (e.g., `image.jpg`).
+- **`<Factor>`**: The scaling factor (e.g., `0.5` to reduce the image by half or `2` to double its size).
 
-### Beispiel
+### Example
 
-#### Beispiel 1: Bild um den Faktor 1.5 vergrößern
+#### Example 1: Resize an image by a factor of 1.5
 
 ```bash
 python script.py image.jpg 1.5
 ```
 
-Dies skaliert das Bild `image.jpg` um den Faktor 1.5 und speichert es als `image_resized_1.5.jpg`.
+This will resize the image `image.jpg` by a factor of 1.5 and save it as `image_resized_1.5.jpg`.
 
-#### Beispiel 2: Bild um den Faktor 0.5 verkleinern
+#### Example 2: Resize an image by a factor of 0.5
 
 ```bash
 python script.py image.jpg 0.5
 ```
 
-Dies verkleinert das Bild `image.jpg` um den Faktor 0.5 und speichert es als `image_resized_0.5.jpg`.
+This will reduce the image `image.jpg` by a factor of 0.5 and save it as `image_resized_0.5.jpg`.
 
-### Fehlerbehandlung
+### Error Handling
 
-Das Skript gibt eine Fehlermeldung aus, wenn:
-- Der Dateiname ungültig oder das Bild nicht geladen werden kann.
-- Der Skalierungsfaktor kein gültiger numerischer Wert ist.
-  
-## Code-Details
+The script will display an error message if:
+- The filename is invalid or the image cannot be opened.
+- The scaling factor is not a valid numeric value.
 
-- **Bildverarbeitung**: Das Skript öffnet das Bild und berechnet die neue Größe basierend auf dem angegebenen Skalierungsfaktor. Die Methode `Image.Resampling.LANCZOS` wird verwendet, um die beste Qualität beim Skalieren zu gewährleisten.
-- **Dateinamensbildung**: Der neue Dateiname setzt sich aus dem Originalnamen und dem Skalierungsfaktor zusammen (z. B. `image_resized_1.5.jpg`).
+## Code Details
+
+- **Image Processing**: The script opens the image and calculates the new size based on the provided scaling factor. The method `Image.Resampling.LANCZOS` is used for high-quality resizing.
+- **Filename Generation**: The new filename consists of the original name and the scaling factor (e.g., `image_resized_1.5.jpg`).
