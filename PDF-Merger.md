@@ -1,5 +1,3 @@
-# PDF Merger Script
-
 This Python script merges all PDF files from a specified folder into a single output PDF file. It uses the `PyPDF2` library to read and merge the PDF files.
 
 ## Requirements
