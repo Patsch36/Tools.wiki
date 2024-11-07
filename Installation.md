@@ -1,13 +1,3 @@
-Here’s an improved version of your instruction page with clear formatting and details for Windows, macOS, and Linux users:
-
----
-
-# Efficient Usage of Command Line Tools
-
-This guide explains how to use the provided command line tools in the most efficient way on **Windows**, **macOS**, and **Linux**. By creating simple scripts and adding them to your system’s path, you can run the tools quickly and easily from any terminal window.
-
----
-
 ## **Windows**
 
 ### 1. Create a Batch Script
