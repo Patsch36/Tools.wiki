@@ -27,6 +27,12 @@ python ssh_tunnel.py --port <PORT>
 - `--port <PORT>`: The port you want to use for the SSH tunnel. If not specified, you will be prompted to enter the port interactively.
 - The script will then read the SSH configuration from the specified path, present you with a list of available hosts, and allow you to choose the desired one.
 
+You can also just start it without port, it then will ask the port lateron in the process.
+
+```bash
+python ssh_tunnel.py
+```
+
 ### Step-by-Step Usage:
 
 1. **Run the script**:
